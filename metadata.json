@@ -1,0 +1,8 @@
+{
+  "name": "Remix: حلقات مسجد الفجير",
+  "description": "تطبيق حلقات مسجد الفجير للاستماع إلى المحاضرات الصوتية، والقرآن الكريم صوت وصورة، ومتابعة أنشطة المسجد مع لوحة تحكم متكاملة للمشرفين.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
